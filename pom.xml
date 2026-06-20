@@ -16,7 +16,7 @@
     <inceptionYear>2012</inceptionYear>
 
     <properties>
-        <lucene.version>10.2.2</lucene.version>
+        <lucene.version>10.4.0</lucene.version>
         <tests.rest.load_packaged>false</tests.rest.load_packaged>
         <skip.unit.tests>true</skip.unit.tests>
         <gpg.keyname>4E899B30</gpg.keyname>

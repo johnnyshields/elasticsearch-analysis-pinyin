@@ -14,7 +14,7 @@
     <description>Pinyin Analysis for Elasticsearch</description>
     <packaging>jar</packaging>
     <properties>
-        <elasticsearch.version>9.1.4</elasticsearch.version>
+        <elasticsearch.version>9.4.2</elasticsearch.version>
         <maven.compiler.target>21</maven.compiler.target>
         <!--<elasticsearch.assembly.descriptor>${basedir}/src/main/assemblies/plugin.xml</elasticsearch.assembly.descriptor>-->
         <plugin.name>analysis-pinyin</plugin.name>
